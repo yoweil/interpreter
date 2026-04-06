@@ -1,0 +1,51 @@
+println("Literals and arithmetic: ")
+println(1 + 2 * 3)
+println((1 + 2) * 3)
+println([1,2] + [3])
+println("ha" * 3)
+println(3 * "ha")
+
+println("Booleans and truthiness: ")
+println(not "")
+println(not [])
+println(not 0)
+println(not nil)
+println(not 1)
+
+println("Slices and indexing: ")
+s = "abcdef"
+println(s[1])
+println(s[1:4])
+l = [10,20,30,40]
+println(l[-1])
+println(l[1:3])
+
+println("Loops and control flow: ")
+for i in range(5)
+    if i == 3 then
+        continue
+    end if
+    if i == 4 then
+        break
+    end if
+    print(i)
+end for
+println("")
+
+println("Functions and returns: ")
+sumTo = function(n)
+    if n == 0 then return 0 end
+    s = 0
+    for i in range(n+1)
+        s += i
+    end for
+    return s
+end function
+println(sumTo(10))
+
+println("Stdlib: len, split, join, parse_num: ")
+println(len("abc"))
+println(len([1,2,3]))
+println(split("a,b,c", ","))
+println(join([1,2,3], ";"))
+println(parse_num("123.5"))

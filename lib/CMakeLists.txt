@@ -1,0 +1,9 @@
+add_library(itmoscript
+	interpreter.cpp
+	../src/stdlib/lib.cpp
+	../src/lexer/lexer.cpp
+	../src/parser/parser.cpp
+	../src/ast/ast.hpp
+	../src/types/types.hpp
+	../src/types/types.cpp
+)
